@@ -3,10 +3,10 @@
 Summary:	Sethdlc utility for 2.4/2.6 kernels
 Name:		sethdlc
 Version:	1.18
-Release:	13
+Release:	14
 License:	GPLv2+
 Group:          System/Kernel and hardware
-URL:		https://hq.pm.waw.pl/hdlc/
+URL:		https://www.kernel.org/doc/Documentation/networking/generic-hdlc.txt
 Source0:	http://www.kernel.org/pub/linux/utils/net/hdlc/%{name}-%{version}.tar.gz
 Source1:	http://www.kernel.org/pub/linux/utils/net/hdlc/%{name}-%{version}.tar.gz.sign
 Patch0:		sethdlc-no-kernel-headers.patch
